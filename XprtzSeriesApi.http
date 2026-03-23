@@ -1,0 +1,6 @@
+@XprtzSeriesApi_HostAddress = http://localhost:5048
+
+GET {{XprtzSeriesApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
